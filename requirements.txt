@@ -1,0 +1,8 @@
+ipykernel
+beautifulsoup4
+python-dotenv
+lxml
+requests
+fastapi
+uvicorn
+langchain-groq

@@ -1,0 +1,16 @@
+[project]
+name = "clinisightai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "fastapi>=0.129.0",
+    "ipykernel>=7.2.0",
+    "langchain-groq>=1.1.2",
+    "lxml>=6.0.2",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+    "uvicorn>=0.41.0",
+]
